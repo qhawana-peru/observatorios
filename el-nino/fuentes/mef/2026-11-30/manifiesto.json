@@ -1,0 +1,56 @@
+{
+  "fecha": "2026-11-30",
+  "descargado": "2026-11-30T22:25:32-05:00",
+  "fuente": "MEF, Consulta Amigable (exportación pública)",
+  "archivos": [
+    {
+      "codigo": "D1",
+      "archivo": "20261130_PP0068_D1_niveles_p1de1.xls",
+      "url": "https://apps5.mineco.gob.pe/transparencia/Navegador/Navegar_7.aspx?_tgt=xls&_uhc=yes&0=&30=0068&1=&y=2026&cpage=1&psize=400",
+      "bytes": 10211,
+      "sha256": "982c912c4281850d4123b27fd0363d0ea718d622903a9e26c4da6e0a0a5a6c4a"
+    },
+    {
+      "codigo": "D2",
+      "archivo": "20261130_PP0068_D2_GR-actividades_p1de1.xls",
+      "url": "https://apps5.mineco.gob.pe/transparencia/Navegador/Navegar_7.aspx?_tgt=xls&_uhc=yes&0=&30=0068&1=R&2=99&3=&ap=Actividad&y=2026&cpage=1&psize=400",
+      "bytes": 45136,
+      "sha256": "5ca9c651d7f4eaa2ca4245af93d0803e4253ac6c40e9b80fcdedc75a45dd93bf"
+    },
+    {
+      "codigo": "D3",
+      "archivo": "20261130_PP0068_D3_GR-proyectos_p1de1.xls",
+      "url": "https://apps5.mineco.gob.pe/transparencia/Navegador/Navegar_7.aspx?_tgt=xls&_uhc=yes&0=&30=0068&1=R&2=99&3=&ap=Proyecto&y=2026&cpage=1&psize=400",
+      "bytes": 32788,
+      "sha256": "99afb3b125cdee133cacf32af6f23308723f8cccf18dfe2ac221f307618c6e0b"
+    },
+    {
+      "codigo": "D4",
+      "archivo": "20261130_PP0068_D4_GL-actividades_p1de1.xls",
+      "url": "https://apps5.mineco.gob.pe/transparencia/Navegador/Navegar_7.aspx?_tgt=xls&_uhc=yes&0=&30=0068&1=M&37=M&5=&ap=Actividad&y=2026&cpage=1&psize=400",
+      "bytes": 42663,
+      "sha256": "1f3a47c0603ae6a3ee6cdfc238d9fe22eb5eb02a8479c25e4f93eb6b2abc5655"
+    },
+    {
+      "codigo": "D5",
+      "archivo": "20261130_PP0068_D5_GL-proyectos_p1de1.xls",
+      "url": "https://apps5.mineco.gob.pe/transparencia/Navegador/Navegar_7.aspx?_tgt=xls&_uhc=yes&0=&30=0068&1=M&37=M&5=&ap=Proyecto&y=2026&cpage=1&psize=400",
+      "bytes": 41100,
+      "sha256": "35c526681c0fadb3919d49d9dbb41cf704b04ead7d8a73e3605096f90385b72b"
+    },
+    {
+      "codigo": "D6",
+      "archivo": "20261130_PP0068_D6_GN-actividades_p1de1.xls",
+      "url": "https://apps5.mineco.gob.pe/transparencia/Navegador/Navegar_7.aspx?_tgt=xls&_uhc=yes&0=&30=0068&1=E&2=&ap=Actividad&y=2026&cpage=1&psize=400",
+      "bytes": 26500,
+      "sha256": "9647444a85f2dbba5a16fe0b5b1388a0fa47704040859bf1a69e7d4ea05b942c"
+    },
+    {
+      "codigo": "D7",
+      "archivo": "20261130_PP0068_D7_GN-proyectos_p1de1.xls",
+      "url": "https://apps5.mineco.gob.pe/transparencia/Navegador/Navegar_7.aspx?_tgt=xls&_uhc=yes&0=&30=0068&1=E&2=&ap=Proyecto&y=2026&cpage=1&psize=400",
+      "bytes": 13122,
+      "sha256": "885398c30ba65f82a6be58f7ee6cf0a653b31c1630e66b75f1d3e3b5d4fba18c"
+    }
+  ]
+}
