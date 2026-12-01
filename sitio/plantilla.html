@@ -237,6 +237,17 @@ svg text{font-family:var(--mono)}
 .rz-t td.n,.rz-t th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .rz-t td .sub,.rz-t th .sub{display:block;font-size:.8rem;color:var(--muted);font-weight:400}
 .rz-t .et{display:inline-block;min-width:4.6em;font:500 11px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.dg-ctl{display:flex;flex-wrap:wrap;gap:10px 24px;margin:14px 0 6px}
+.dg-fig{margin:6px 0 16px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 14px 10px}
+.dg-fig figcaption{font-weight:600;margin-bottom:6px}
+.dg-chart svg{display:block;width:100%;height:auto;overflow:visible}
+.dg-chart text{font:11px var(--mono);fill:var(--muted)}
+.dg-chart .ax{stroke:var(--line)}
+.dg-chart .hito line{stroke:var(--muted);stroke-dasharray:3 3}
+.dg-chart .hito text{fill:var(--ink)}
+.dg-chart .inc{fill:var(--sunk)}
+.dg-leg{display:flex;flex-wrap:wrap;gap:6px 16px;font:12px var(--mono);color:var(--muted);margin-top:6px}
+.dg-leg i{display:inline-block;width:18px;height:0;border-top:3px solid;vertical-align:middle;margin-right:6px}
 .rz-t tr.tot td{font-weight:600;border-top:2px solid var(--line)}
 .rz-t td .linea{display:block;white-space:nowrap}
 .nv{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;font-size:.84rem}
@@ -434,15 +445,26 @@ footer strong{color:var(--ink)}
 
   <section style="--eje:var(--magenta)" aria-labelledby="h-dengue" data-tab="emergencias" id="dengue-sec">
     <div class="sec-head">
-      <h2 id="h-dengue">Dengue en las regiones del piloto</h2>
-      <p class="muted">Casos confirmados y probables acumulados hasta la semana epidemiológica <span class="dg-se">—</span> de cada año, para comparar periodos iguales. Fuente: <a id="dg-src" target="_blank" rel="noopener">—</a>, corte al <span id="dg-corte">—</span>.</p>
+      <h2 id="h-dengue">Salud: dengue, leptospirosis y diarreas</h2>
+      <p class="muted">Tres enfermedades que suelen subir con el calor y las lluvias, semana a semana desde enero, con las fechas de la alerta de El Niño marcadas. Fuente: salas situacionales del CDC-MINSA (<span id="dg-cortes">—</span>).</p>
     </div>
     <p class="alertbox" id="dg-alerta">—</p>
+    <div class="dg-ctl">
+      <div class="chips" id="dg-enf" role="group" aria-label="Enfermedad"></div>
+      <div class="chips" id="dg-amb" role="group" aria-label="Ámbito"></div>
+    </div>
+    <figure class="dg-fig">
+      <figcaption id="dg-cap">—</figcaption>
+      <div id="dg-chart" class="dg-chart"></div>
+      <p class="small muted" id="dg-nota">—</p>
+    </figure>
     <div class="rz-wrap"><table class="rz-t" id="dg-tabla"></table></div>
+    <p class="small muted">Casos acumulados hasta la misma semana de cada año (dengue hasta la <span class="dg-se">—</span>; leptospirosis hasta la <span class="lp-se">—</span>), para comparar periodos iguales.</p>
     <ul class="rules">
-      <li><b>¿Está relacionado con El Niño? Es probable, pero aquí no se demuestra.</b> El CDC-MINSA atribuyó en parte las epidemias de 2023 y 2024 a El Niño costero y al ciclón Yaku, y en octubre emitió una alerta epidemiológica por El Niño 2026-2027. El calor y las lluvias favorecen al zancudo que transmite el dengue. Pero en el número de casos también influyen el serotipo que circula, cuántas personas ya tuvieron dengue, el almacenamiento de agua y el control del vector. Estas tablas muestran coincidencia en el tiempo y en el lugar, no causa.</li>
-      <li><b>Lo llamativo es la época.</b> El dengue en la costa norte suele subir entre enero y mayo. Que la semana <span class="dg-se">—</span> tenga muchos más casos que la misma semana de años anteriores, incluido 2023, es lo que hace pensar en el calor anómalo que reporta el ENFEN, aunque no lo prueba.</li>
-      <li><b>Cuidado con el porcentaje.</b> 2025 tuvo muy pocos casos, así que el aumento frente a 2025 se ve enorme. Por eso la tabla muestra también 2023 y 2024.</li>
+      <li><b>¿Están relacionadas con El Niño? Es probable, pero aquí no se demuestra.</b> El CDC-MINSA atribuyó en parte las epidemias de dengue de 2023 y 2024 a El Niño costero y al ciclón Yaku, y en octubre emitió una alerta epidemiológica por El Niño 2026-2027. El calor favorece al zancudo del dengue; las lluvias e inundaciones, el contacto con agua contaminada (leptospirosis y diarreas). Pero también influyen el serotipo que circula, la inmunidad previa, el agua almacenada, el saneamiento y el control. Los gráficos muestran coincidencia en el tiempo y en el lugar, no causa.</li>
+      <li><b>Lo llamativo es la época.</b> En la costa norte el dengue suele concentrarse entre enero y mayo. En 2026 empieza a subir en agosto y se acelera en octubre y noviembre, en plena alerta y con temperaturas récord según el ENFEN. La leptospirosis en Piura sube desde abril (semana 14), cuando el ENFEN pronosticaba lluvias fuertes en la costa norte.</li>
+      <li><b>Las últimas semanas siempre están incompletas.</b> Los casos se cuentan por la semana en que empezaron los síntomas y se siguen notificando después. La caída de las dos últimas semanas no es una mejora: es atraso del registro.</li>
+      <li><b>Cuidado con el porcentaje.</b> 2025 fue un año bajo, así que cualquier comparación con 2025 se ve enorme. Por eso el gráfico del dengue muestra también 2023, año de El Niño costero.</li>
     </ul>
   </section>
 
@@ -877,18 +899,49 @@ renderLog();
   sp.innerHTML=`<option value="">Todas</option>`; pinta();
 })();
 
-/* --- dengue (CDC-MINSA) --- */
-(()=>{const DG=DATA.dengue; if(!DG) return;
-  document.querySelectorAll(".dg-se").forEach(e=>e.textContent=DG.se);
-  const a=document.getElementById("dg-src"); a.href=DG.url; a.textContent=DG.fuente;
-  document.getElementById("dg-corte").textContent=DG.corte_largo;
-  const N=DG.nacional, t=DG.tabla["PERÚ"];
-  document.getElementById("dg-alerta").innerHTML=`<b>Perú: ${t["2026"].toLocaleString("es-PE")} casos y ${N.defunciones_hasta_se["2026"]} defunciones hasta la semana ${DG.se}</b><span>Solo en la semana ${DG.se} hubo ${N.casos_en_la_se["2026"].toLocaleString("es-PE")} casos; en la misma semana de 2023 fueron ${N.casos_en_la_se["2023"].toLocaleString("es-PE")} y en 2025, ${N.casos_en_la_se["2025"].toLocaleString("es-PE")}. Las cuatro regiones del piloto suman ${["LA LIBERTAD","PIURA","LAMBAYEQUE","TUMBES"].reduce((s,k)=>s+DG.tabla[k]["2026"],0).toLocaleString("es-PE")} casos: más de la mitad del país.</span>`;
+/* --- salud: dengue, leptospirosis y EDA (CDC-MINSA) --- */
+(()=>{const DG=DATA.dengue; if(!DG||!DG.enf) return;
+  const E=DG.enf, N=v=>v.toLocaleString("es-PE");
+  document.querySelectorAll(".dg-se").forEach(e=>e.textContent="semana "+E.dengue.se);
+  document.querySelectorAll(".lp-se").forEach(e=>e.textContent="semana "+E.leptospirosis.se);
+  document.getElementById("dg-cortes").innerHTML=["dengue","leptospirosis","eda"].map(k=>`<a href="${E[k].url}" target="_blank" rel="noopener">${E[k].nombre.replace(/ \(EDA\)/,"")}</a> semana ${E[k].se}, al ${E[k].corte_largo.replace(/ de 2026$/,"")}`).join("; ");
+  const t=DG.tabla["PERÚ"], L=DG.tabla_lepto["PERÚ"], dn=E.dengue.nacional, ln=E.leptospirosis.nacional;
+  const piloto=["LA LIBERTAD","PIURA","LAMBAYEQUE","TUMBES"];
+  document.getElementById("dg-alerta").innerHTML=`<b>Dengue: ${N(t["2026"])} casos y ${dn.defunciones_hasta_se["2026"]} defunciones en el país hasta la semana ${E.dengue.se}</b><span>En la semana ${E.dengue.se} hubo ${N(dn.casos_en_la_se["2026"])} casos; en la misma semana de 2023 fueron ${N(dn.casos_en_la_se["2023"])}. Leptospirosis: ${N(L["2026"])} casos y ${ln.defunciones_hasta_se["2026"]} defunciones hasta la semana ${E.leptospirosis.se}, ${(L["2026"]/L["2025"]).toFixed(1).replace(".",",")} veces lo de 2025. Las cuatro regiones del piloto suman ${N(piloto.reduce((s,k)=>s+DG.tabla[k]["2026"],0))} casos de dengue, el ${Math.round(piloto.reduce((s,k)=>s+DG.tabla[k]["2026"],0)/t["2026"]*100)} % del país.</span>`;
+  const AMB=[["PERÚ","Perú"],["TUMBES","Tumbes"],["PIURA","Piura"],["LAMBAYEQUE","Lambayeque"],["LA LIBERTAD","La Libertad"]];
+  const ENF=[["dengue","Dengue"],["leptospirosis","Leptospirosis"],["eda","Diarreas (EDA)"]];
+  let st={e:"dengue",a:"PERÚ"};
+  const chips=(id,arr,key)=>{const el=document.getElementById(id); el.innerHTML=arr.map(([k,n])=>`<button class="chip" data-k="${k}" aria-pressed="${st[key]===k}">${n}</button>`).join("");
+    el.onclick=ev=>{const b=ev.target.closest("button"); if(!b) return; st[key]=b.dataset.k; el.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.k===st[key]))); draw();};};
+  chips("dg-enf",ENF,"e"); chips("dg-amb",AMB,"a");
+  const COL={"2026":"var(--magenta)","2025":"var(--m0)","2024":"var(--oro)","2023":"var(--turq)"};
+  function draw(){
+    const e=E[st.e], S=(e.serie||{})[st.a]; const box=document.getElementById("dg-chart");
+    const nm=AMB.find(x=>x[0]===st.a)[1];
+    document.getElementById("dg-cap").textContent=`${e.nombre}: ${e.unidad} por semana, ${nm}`;
+    if(!S){box.innerHTML='<p class="muted">Sin serie para este ámbito.</p>';return;}
+    const yrs=[...e.anios_comparacion,"2026"].filter(y=>S[y]);
+    const sm=window.innerWidth<600, W=sm?420:760,H=sm?280:300,ml=sm?44:54,mr=14,mt=34,mb=34, X=w=>ml+(w-1)*(W-ml-mr)/51;
+    const mx=Math.max(1,...yrs.flatMap(y=>S[y].slice(0,52)));
+    const step=Math.pow(10,Math.floor(Math.log10(mx))); const top=Math.ceil(mx/step)*step; const Y=v=>H-mb-(v/top)*(H-mt-mb);
+    const n26=S["2026"].length, inc=DG.incompletas;
+    let g=`<rect class="inc" x="${X(n26-inc+1)-4}" y="${mt}" width="${X(n26)-X(n26-inc+1)+8}" height="${H-mt-mb}"/>`;
+    for(let i=0;i<=4;i++){const v=top*i/4; g+=`<line class="ax" x1="${ml}" x2="${W-mr}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${ml-6}" y="${Y(v)+4}" text-anchor="end">${N(Math.round(v))}</text>`;}
+    for(const w of (sm?[1,20,40,52]:[1,10,20,30,40,52])) g+=`<text x="${X(w)}" y="${H-mb+16}" text-anchor="middle">${w}</text>`;
+    g+=`<text x="${W-mr}" y="${H-4}" text-anchor="end">semana epidemiológica</text>`;
+    DG.hitos.forEach((h,i)=>{const r=X(h.se)>W*0.7; g+=`<g class="hito"><line x1="${X(h.se)}" x2="${X(h.se)}" y1="${mt-4}" y2="${H-mb}"/><text x="${X(h.se)+(r?-3:3)}" y="${mt-8-(i%2)*12}" text-anchor="${r?"end":"start"}">${sm?h.fecha:h.fecha+": "+h.texto}</text></g>`;});
+    for(const y of yrs){const a=S[y].slice(0,52); const d=a.map((v,i)=>`${i?"L":"M"}${X(i+1).toFixed(1)},${Y(v).toFixed(1)}`).join("");
+      g+=`<path d="${d}" fill="none" stroke="${COL[y]}" stroke-width="${y==="2026"?3:1.8}" ${y==="2023"?'stroke-dasharray="5 4"':""} stroke-linejoin="round"><title>${y}</title></path>`;}
+    const last=S["2026"][n26-1-inc]; g+=`<circle cx="${X(n26-inc)}" cy="${Y(last)}" r="4" fill="var(--magenta)"/><text x="${X(n26-inc)-6}" y="${Y(last)-8}" text-anchor="end" style="fill:var(--ink);font-weight:600">${N(last)}</text>`;
+    box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${e.nombre} por semana en ${nm}">${g}</svg><div class="dg-leg">${yrs.map(y=>`<span><i style="border-color:${COL[y]};${y==="2023"?"border-top-style:dashed":""}"></i>${y}${y==="2023"?" (El Niño costero)":""}</span>`).join("")}<span><i style="border-top:10px solid var(--sunk);width:12px"></i>semanas incompletas</span></div>`;
+    const sum=y=>S[y].slice(0,e.se).reduce((a,b)=>a+b,0);
+    document.getElementById("dg-nota").textContent=`Hasta la semana ${e.se}: ${N(sum("2026"))} ${e.unidad} en 2026 frente a ${N(sum("2025"))} en 2025.`+(e.nota_fuente&&st.a==="PERÚ"?" "+e.nota_fuente:"")+(sm?" Líneas punteadas: "+DG.hitos.map(h=>h.fecha+", "+h.texto).join("; ")+".":"");
+  }
+  draw(); let rz; addEventListener("resize",()=>{clearTimeout(rz); rz=setTimeout(draw,200);});
   const regs=[["LA LIBERTAD","La Libertad"],["PIURA","Piura"],["LAMBAYEQUE","Lambayeque"],["TUMBES","Tumbes"],["PERÚ","Perú (total)"]];
-  const an=["2023","2024","2025","2026"];
-  document.getElementById("dg-tabla").innerHTML=`<thead><tr><th>Región</th>${an.map(y=>`<th class="n">${y}${y==="2023"?'<span class="sub">El Niño costero y Yaku</span>':""}</th>`).join("")}<th class="n">2026 frente a 2025</th></tr></thead><tbody>`+
-    regs.map(([k,n])=>{const r=DG.tabla[k], x=r["2025"]?r["2026"]/r["2025"]:null, v=x==null?null:(x>=10?Math.round(x):x.toFixed(1).replace(".",","));
-      return `<tr${k==="PERÚ"?' class="tot"':""}><td>${n}</td>${an.map(y=>`<td class="n">${r[y].toLocaleString("es-PE")}</td>`).join("")}<td class="n">${v==null?"—":x>=2?v+" veces":"+"+Math.round((x-1)*100)+" %"}</td></tr>`}).join("")+"</tbody>";
+  const x=(a,b)=>{if(!b) return "—"; const r=a/b; return r>=10?Math.round(r)+" veces":r>=2?r.toFixed(1).replace(".",",")+" veces":"+"+Math.round((r-1)*100)+" %";};
+  document.getElementById("dg-tabla").innerHTML=`<thead><tr><th rowspan="2">Región</th><th class="n" colspan="4">Dengue<span class="sub">semana ${E.dengue.se}</span></th><th class="n" colspan="3">Leptospirosis<span class="sub">semana ${E.leptospirosis.se}</span></th></tr><tr><th class="n">2023</th><th class="n">2025</th><th class="n">2026</th><th class="n">2026 / 2025</th><th class="n">2025</th><th class="n">2026</th><th class="n">2026 / 2025</th></tr></thead><tbody>`+
+    regs.map(([k,n])=>{const r=DG.tabla[k], l=DG.tabla_lepto[k]; return `<tr${k==="PERÚ"?' class="tot"':""}><td>${n}</td><td class="n">${N(r["2023"])}</td><td class="n">${N(r["2025"])}</td><td class="n">${N(r["2026"])}</td><td class="n">${x(r["2026"],r["2025"])}</td><td class="n">${N(l["2025"])}</td><td class="n">${N(l["2026"])}</td><td class="n">${x(l["2026"],l["2025"])}</td></tr>`}).join("")+"</tbody>";
 })();
 /* --- pestañas: cada sección con data-tab va a su panel; la dirección (#avisos, #brechas…) abre la pestaña --- */
 (function(){

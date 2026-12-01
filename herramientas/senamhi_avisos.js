@@ -12,7 +12,12 @@ const DESDE = "2026-09-01";
 (() => {
   const tx = h => { const e = document.createElement("div"); e.innerHTML = h; return e.textContent.trim(); };
   const d = jQuery("table").first().DataTable().rows().data().toArray();
-  return d.map(r => [tx(r[1]).replace(/\s*\(.*$/, "").trim(), tx(r[0]), r[2], r[3], r[4], tx(r[6])])
+  // Desde fines de noviembre de 2026 la tabla trae filas de 10 campos:
+  // [estado, id, año, título, número, emisión, inicio, fin, horas, nivel 1-4]. Antes traía HTML en 7 campos.
+  const NIV = {1: "VERDE", 2: "AMARILLO", 3: "NARANJA", 4: "ROJO"};
+  const fila = r => r.length >= 10 ? [String(r[4]), r[3], r[5], r[6], r[7], NIV[r[9]] || String(r[9])]
+                                   : [tx(r[1]).replace(/\s*\(.*$/, "").trim(), tx(r[0]), r[2], r[3], r[4], tx(r[6])];
+  return d.map(fila)
     .filter(x => x[3] >= DESDE && /PRECIPITAC|LLUVIA/i.test(x[1]) && !/CANCELAD/i.test(x[1]))
     .map(x => x.join("|")).join("\n");
 })();
