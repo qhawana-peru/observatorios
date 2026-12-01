@@ -25,7 +25,15 @@ EST = {"BORJA": ("LORETO", "DATEM DEL MARAÑON", "Intercuenca 49877"), "BELLAVIS
        "PUERTO ALEGRIA": ("LORETO", "MARISCAL RAMON CASTILLA", "Intercuenca 4977"), "NAUTA": ("LORETO", "LORETO", "Intercuenca Bajo Marañón"),
        "HUALLAPE": ("CAJAMARCA", "JAEN", "Cuenca Chinchipe"),
        # Agregadas el 25 nov 2026 (mapa de estaciones del SENAMHI + provincias del INEI en IDESEP):
-       "HACIENDA BARRIOS": ("PIURA", "MORROPON", "Cuenca Piura"), "PTE. SIMÓN RODRÍGUEZ": ("PIURA", "PAITA", "Cuenca Chira")}
+       "HACIENDA BARRIOS": ("PIURA", "MORROPON", "Cuenca Piura"), "PTE. SIMÓN RODRÍGUEZ": ("PIURA", "PAITA", "Cuenca Chira"),
+       # Agregadas el 1 dic 2026 (mapa de estaciones del SENAMHI + provincias, departamentos y cuencas en IDESEP):
+       "BIAVO": ("SAN MARTIN", "BELLAVISTA", "Cuenca Biabo"), "CACAO": ("CAJAMARCA", "JAEN", "Cuenca Chamaya"),
+       "LA ARDILLA": ("PIURA", "SULLANA", "Cuenca Chira"), "LOS NARANJOS": ("AMAZONAS", "UTCUBAMBA", "Cuenca Utcubamba"),
+       "MASHCÓN": ("CAJAMARCA", "CAJAMARCA", "Cuenca Crisnejas"), "PAUCARTAMBO": ("CUSCO", "PAUCARTAMBO", "Cuenca Urubamba"),
+       "PTE. CHILETE": ("CAJAMARCA", "CONTUMAZA", "Cuenca Jequetepeque"), "PUCHACA": ("LAMBAYEQUE", "FERREÑAFE", "Cuenca Motupe"),
+       "RIO TULUMAYO": ("JUNIN", "CHANCHAMAYO", "Cuenca Perené"), "SALITRAL": ("PIURA", "MORROPON", "Cuenca Piura"),
+       "SHANAO": ("SAN MARTIN", "LAMAS", "Cuenca Mayo")}
+# Sin ubicar a propósito: LAGARTO IRD y YURIMAGUAS DHN no figuran en el mapa de estaciones del SENAMHI (son de otras redes).
 
 
 def lluvia(ruta):

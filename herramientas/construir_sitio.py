@@ -160,14 +160,35 @@ def construir_riesgo() -> dict:
 
 
 def construir_dengue() -> dict:
-    """Dengue (CDC-MINSA): casos acumulados hasta la misma semana epidemiológica, por departamento y año."""
-    with open(os.path.join(EN, "config", "dengue.json"), encoding="utf-8") as f:
+    """Enfermedades sensibles al clima (CDC-MINSA): tablas por departamento y series semanales.
+
+    Se mantiene la clave "dengue" en DATA por compatibilidad; incluye leptospirosis y EDA."""
+    with open(os.path.join(EN, "config", "enfermedades.json"), encoding="utf-8") as f:
         cfg = json.load(f)
-    tabla = {}
-    for r in leer_csv(os.path.join(EN, "datos", "dengue_cdc.csv")):
-        tabla.setdefault(r["departamento"], {})[r["anio"]] = int(r["casos_hasta_se"])
-    return {k: cfg[k] for k in ("fuente", "url", "se", "nacional", "alertas")} | {
-        "corte_largo": etiqueta(cfg["corte"], True), "consultado_largo": etiqueta(cfg["consultado"], True), "tabla": tabla}
+
+    def tabla(nombre):
+        t = {}
+        for r in leer_csv(os.path.join(EN, "datos", nombre)):
+            t.setdefault(r["departamento"], {})[r["anio"]] = int(r["casos_hasta_se"])
+        return t
+
+    semanal = {}
+    for r in leer_csv(os.path.join(EN, "datos", "enfermedades_semanal.csv")):
+        semanal.setdefault(r["enfermedad"], {}).setdefault(r["ambito"], {}).setdefault(r["anio"], {})[int(r["semana"])] = int(r["casos"])
+    for e in semanal.values():
+        for amb in e.values():
+            for y, w in amb.items():
+                n = max(w)
+                amb[y] = [w.get(i, 0) for i in range(1, n + 1)]
+    enf = {}
+    for k in ("dengue", "leptospirosis", "eda"):
+        c = cfg[k]
+        enf[k] = {x: c[x] for x in c if x not in ("corte",)} | {"corte_largo": etiqueta(c["corte"], True), "serie": semanal.get(k, {})}
+    d = cfg["dengue"]
+    return {"fuente": d["fuente"], "url": d["url"], "se": d["se"], "nacional": d["nacional"], "alertas": cfg["alertas"],
+            "corte_largo": etiqueta(d["corte"], True), "consultado_largo": etiqueta(cfg["consultado"], True),
+            "tabla": tabla("dengue_cdc.csv"), "tabla_lepto": tabla("leptospirosis_cdc.csv"),
+            "hitos": cfg["hitos"], "incompletas": cfg["semanas_incompletas"], "enf": enf}
 
 
 def construir_emergencias() -> dict:
