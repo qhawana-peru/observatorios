@@ -1,0 +1,1051 @@
+<style type="text/css">
+	
+body
+{
+	font-weight: normal;
+	font-size: 0.7em;
+	word-spacing: normal;
+	text-transform: none;
+	font-family: Arial, Verdana, Helvetica, sans-serif;
+	letter-spacing: normal;
+	background-color: #ffffff;
+	padding: 0px;
+	margin: 0px;
+	height: 100%;
+	left: 0px;
+	right: 0px;
+	border: 0px;
+}
+
+/* Panel Historial */
+#PnlHistory
+{    
+    background-color: #ffffff;
+}
+
+.History
+{
+    width: 100%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border: solid 1px #dddddd;
+}
+
+.History tr
+{
+    height: 20px;
+}
+
+.History tr.alt
+{
+}
+
+.History td
+{
+    border-left: solid 1px #dddddd;
+    border-right: solid 1px #dddddd;
+}
+/* Panel Historial - Fin */
+
+/* Panel Datos */
+#PnlData
+{
+    background-color: #ffffff;
+}
+
+.MapTable
+{
+    background-color: #3a6ea5;
+    color: #ffffff;
+    border-collapse: collapse;
+    border-width: 0px;
+}
+
+.MapTable tr
+{
+    height: 18px;
+}
+
+.MapTable td
+{
+    border: solid 1px #dddddd;
+    text-align: center;
+    font-weight: bold;
+    vertical-align: middle;
+}
+
+.Data
+{    
+    width: 100%;
+    border-collapse: collapse;
+    border-width: 0px;
+}
+
+.Data tr
+{
+    cursor: pointer;    
+    height: 22px;
+    text-align: right;
+}
+
+.Data tr.alt
+{
+}
+
+.Data tr.More
+{
+    text-align: left;
+    height: auto;
+    background-color: #f1f1f1;    
+}
+
+.Data tr.More td
+{
+    padding-left: 4px;
+}
+
+.Data td
+{
+    border: solid 1px #dddddd;
+}
+/* Panel Datos - Fin */
+
+/* Cabecera */
+#hd
+{
+    font-size: 8pt;   
+}
+
+#hd .title
+{
+    font-size: 12pt;
+    font-weight: bold;
+    font-family: Verdana;
+}
+
+#hd .subtitle
+{
+    font-size: 8pt;
+    font-family: Verdana;
+}
+
+#hd .fecha
+{
+    font-size: 8pt;
+}
+
+#hd span.value
+{
+    font-size: 10pt;
+}
+
+/* Cabecera - End */
+</style><body>
+	<table id="hd">
+		<tr>
+			<td colspan="9"><div class='title'><img src='../Images/Transparencia.gif' alt='' height='40' /><br /><br />Consulta Amigable</div><div class='subtitle'>Consulta de Ejecución del Gasto</div><br /><div class='fecha'>Fecha de la Consulta: 07-diciembre-2026</div><br /><b>Año de Ejecución: <span class='value'>2026</span><br />Incluye: <span class='value'>Sólo Actividades</span></b></td>
+		</tr>
+	</table>
+	<table id="ctl00_CPH1_Mt0" class="MapTable" width="100%">
+		<tr id="ctl00_CPH1_Mt0_Row0">
+			<td id="ctl00_CPH1_Mt0_td1" title="Concepto" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td1&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;">Pliego</td><td id="ctl00_CPH1_Mt0_td2" title="Presupuesto Institucional de Apertura" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td2&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" width="100" nowrap="nowrap">PIA</td><td id="ctl00_CPH1_Mt0_td3" title="Presupuesto Institucional Modificado" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td3&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" width="100" nowrap="nowrap">PIM</td><td id="ctl00_CPH1_Mt0_td9" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td9&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" width="100">Certificación</td><td id="ctl00_CPH1_Mt0_td4" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td4&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" width="100">Compromiso Anual</td><td id="ctl00_CPH1_Mt0_TableCell1" title="Ejecución de Gastos en las diferentes fases" colspan="3">
+                                Ejecución
+                                </td><td id="ctl00_CPH1_Mt0_td8" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td8&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" width="50">Avance %&nbsp;
+                            </td>
+		</tr><tr id="ctl00_CPH1_Mt0_Row1">
+			<td id="ctl00_CPH1_Mt0_td5" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td5&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" width="100">Atención de Compromiso Mensual&nbsp;
+                            </td><td id="ctl00_CPH1_Mt0_td6" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td6&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" width="100" nowrap="nowrap">Devengado&nbsp;
+                            </td><td id="ctl00_CPH1_Mt0_td7" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td7&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" width="100" nowrap="nowrap">Girado&nbsp;
+                            </td>
+		</tr>
+	</table>
+                            <table class="Data" cellspacing="0" cellpadding="1">
+                        
+                            <tr id="tr0" onclick='kCod="440";tr_clk(0, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left" style="width: auto">
+                                    440: GOBIERNO REGIONAL DEL DEPARTAMENTO DE AMAZONAS
+                                    
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    4,142,663
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    6,768,707
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    6,585,122
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    6,523,795
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    6,424,702
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    6,209,032
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    6,172,271
+                                </td>
+                                <td style="white-space: nowrap; width: 50px">&nbsp;
+                                    91.7
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr1" onclick='kCod="441";tr_clk(1, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    441: GOBIERNO REGIONAL DEL DEPARTAMENTO DE ANCASH
+                                    
+                                </td>
+                                <td>
+                                    7,182,271
+                                </td>
+                                <td>
+                                    21,591,731
+                                </td>
+                                <td>
+                                    18,578,444
+                                </td>
+                                <td>
+                                    15,627,971
+                                </td>
+                                <td>
+                                    15,613,624
+                                </td>
+                                <td>
+                                    13,004,766
+                                </td>
+                                <td>
+                                    12,742,825
+                                </td>
+                                <td>&nbsp;
+                                    60.2
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr2" onclick='kCod="442";tr_clk(2, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    442: GOBIERNO REGIONAL DEL DEPARTAMENTO DE APURIMAC
+                                    
+                                </td>
+                                <td>
+                                    5,181,576
+                                </td>
+                                <td>
+                                    5,719,531
+                                </td>
+                                <td>
+                                    5,527,832
+                                </td>
+                                <td>
+                                    5,367,458
+                                </td>
+                                <td>
+                                    5,335,058
+                                </td>
+                                <td>
+                                    4,220,833
+                                </td>
+                                <td>
+                                    4,202,970
+                                </td>
+                                <td>&nbsp;
+                                    73.8
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr3" onclick='kCod="443";tr_clk(3, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    443: GOBIERNO REGIONAL DEL DEPARTAMENTO DE AREQUIPA
+                                    
+                                </td>
+                                <td>
+                                    5,266,222
+                                </td>
+                                <td>
+                                    45,015,657
+                                </td>
+                                <td>
+                                    28,721,590
+                                </td>
+                                <td>
+                                    17,538,948
+                                </td>
+                                <td>
+                                    17,454,179
+                                </td>
+                                <td>
+                                    14,888,611
+                                </td>
+                                <td>
+                                    14,780,684
+                                </td>
+                                <td>&nbsp;
+                                    33.1
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr4" onclick='kCod="444";tr_clk(4, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    444: GOBIERNO REGIONAL DEL DEPARTAMENTO DE AYACUCHO
+                                    
+                                </td>
+                                <td>
+                                    6,949,524
+                                </td>
+                                <td>
+                                    12,127,582
+                                </td>
+                                <td>
+                                    11,236,532
+                                </td>
+                                <td>
+                                    10,149,264
+                                </td>
+                                <td>
+                                    10,087,450
+                                </td>
+                                <td>
+                                    9,605,769
+                                </td>
+                                <td>
+                                    9,414,183
+                                </td>
+                                <td>&nbsp;
+                                    79.2
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr5" onclick='kCod="445";tr_clk(5, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    445: GOBIERNO REGIONAL DEL DEPARTAMENTO DE CAJAMARCA
+                                    
+                                </td>
+                                <td>
+                                    5,411,435
+                                </td>
+                                <td>
+                                    12,043,498
+                                </td>
+                                <td>
+                                    11,603,603
+                                </td>
+                                <td>
+                                    9,704,113
+                                </td>
+                                <td>
+                                    9,173,798
+                                </td>
+                                <td>
+                                    8,433,193
+                                </td>
+                                <td>
+                                    8,284,378
+                                </td>
+                                <td>&nbsp;
+                                    70.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr6" onclick='kCod="446";tr_clk(6, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    446: GOBIERNO REGIONAL DEL DEPARTAMENTO DE CUSCO
+                                    
+                                </td>
+                                <td>
+                                    8,467,833
+                                </td>
+                                <td>
+                                    8,585,670
+                                </td>
+                                <td>
+                                    8,213,492
+                                </td>
+                                <td>
+                                    8,120,779
+                                </td>
+                                <td>
+                                    7,990,942
+                                </td>
+                                <td>
+                                    7,373,541
+                                </td>
+                                <td>
+                                    7,243,765
+                                </td>
+                                <td>&nbsp;
+                                    85.9
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr7" onclick='kCod="447";tr_clk(7, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    447: GOBIERNO REGIONAL DEL DEPARTAMENTO DE HUANCAVELICA
+                                    
+                                </td>
+                                <td>
+                                    10,056,084
+                                </td>
+                                <td>
+                                    13,200,522
+                                </td>
+                                <td>
+                                    12,797,073
+                                </td>
+                                <td>
+                                    11,085,387
+                                </td>
+                                <td>
+                                    10,660,786
+                                </td>
+                                <td>
+                                    7,673,850
+                                </td>
+                                <td>
+                                    7,600,619
+                                </td>
+                                <td>&nbsp;
+                                    58.1
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr8" onclick='kCod="448";tr_clk(8, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    448: GOBIERNO REGIONAL DEL DEPARTAMENTO DE HUANUCO
+                                    
+                                </td>
+                                <td>
+                                    4,120,743
+                                </td>
+                                <td>
+                                    7,255,249
+                                </td>
+                                <td>
+                                    6,908,276
+                                </td>
+                                <td>
+                                    5,637,156
+                                </td>
+                                <td>
+                                    5,341,712
+                                </td>
+                                <td>
+                                    4,334,940
+                                </td>
+                                <td>
+                                    4,141,053
+                                </td>
+                                <td>&nbsp;
+                                    59.7
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr9" onclick='kCod="449";tr_clk(9, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    449: GOBIERNO REGIONAL DEL DEPARTAMENTO DE ICA
+                                    
+                                </td>
+                                <td>
+                                    15,788,576
+                                </td>
+                                <td>
+                                    306,212,227
+                                </td>
+                                <td>
+                                    305,792,856
+                                </td>
+                                <td>
+                                    305,748,092
+                                </td>
+                                <td>
+                                    305,568,699
+                                </td>
+                                <td>
+                                    273,683,922
+                                </td>
+                                <td>
+                                    272,335,698
+                                </td>
+                                <td>&nbsp;
+                                    89.4
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr10" onclick='kCod="450";tr_clk(10, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    450: GOBIERNO REGIONAL DEL DEPARTAMENTO DE JUNIN
+                                    
+                                </td>
+                                <td>
+                                    5,863,128
+                                </td>
+                                <td>
+                                    6,631,339
+                                </td>
+                                <td>
+                                    5,932,640
+                                </td>
+                                <td>
+                                    5,705,125
+                                </td>
+                                <td>
+                                    5,628,686
+                                </td>
+                                <td>
+                                    5,492,901
+                                </td>
+                                <td>
+                                    5,481,339
+                                </td>
+                                <td>&nbsp;
+                                    82.8
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr11" onclick='kCod="451";tr_clk(11, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    451: GOBIERNO REGIONAL DEL DEPARTAMENTO DE LA LIBERTAD
+                                    
+                                </td>
+                                <td>
+                                    8,445,352
+                                </td>
+                                <td>
+                                    39,177,954
+                                </td>
+                                <td>
+                                    31,684,173
+                                </td>
+                                <td>
+                                    13,778,937
+                                </td>
+                                <td>
+                                    12,883,496
+                                </td>
+                                <td>
+                                    10,180,146
+                                </td>
+                                <td>
+                                    10,122,537
+                                </td>
+                                <td>&nbsp;
+                                    26.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr12" onclick='kCod="452";tr_clk(12, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    452: GOBIERNO REGIONAL DEL DEPARTAMENTO DE LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    7,030,197
+                                </td>
+                                <td>
+                                    40,792,255
+                                </td>
+                                <td>
+                                    35,608,085
+                                </td>
+                                <td>
+                                    27,182,765
+                                </td>
+                                <td>
+                                    24,757,200
+                                </td>
+                                <td>
+                                    20,600,808
+                                </td>
+                                <td>
+                                    19,615,608
+                                </td>
+                                <td>&nbsp;
+                                    50.5
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr13" onclick='kCod="453";tr_clk(13, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    453: GOBIERNO REGIONAL DEL DEPARTAMENTO DE LORETO
+                                    
+                                </td>
+                                <td>
+                                    4,707,036
+                                </td>
+                                <td>
+                                    7,455,228
+                                </td>
+                                <td>
+                                    6,646,760
+                                </td>
+                                <td>
+                                    6,616,896
+                                </td>
+                                <td>
+                                    6,593,815
+                                </td>
+                                <td>
+                                    6,444,086
+                                </td>
+                                <td>
+                                    6,443,025
+                                </td>
+                                <td>&nbsp;
+                                    86.4
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr14" onclick='kCod="454";tr_clk(14, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    454: GOBIERNO REGIONAL DEL DEPARTAMENTO DE MADRE DE DIOS
+                                    
+                                </td>
+                                <td>
+                                    3,611,076
+                                </td>
+                                <td>
+                                    3,663,727
+                                </td>
+                                <td>
+                                    3,274,318
+                                </td>
+                                <td>
+                                    3,230,190
+                                </td>
+                                <td>
+                                    3,205,947
+                                </td>
+                                <td>
+                                    2,953,285
+                                </td>
+                                <td>
+                                    2,919,553
+                                </td>
+                                <td>&nbsp;
+                                    80.6
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr15" onclick='kCod="455";tr_clk(15, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    455: GOBIERNO REGIONAL DEL DEPARTAMENTO DE MOQUEGUA
+                                    
+                                </td>
+                                <td>
+                                    2,430,653
+                                </td>
+                                <td>
+                                    11,393,897
+                                </td>
+                                <td>
+                                    8,031,310
+                                </td>
+                                <td>
+                                    7,849,215
+                                </td>
+                                <td>
+                                    7,781,403
+                                </td>
+                                <td>
+                                    5,225,072
+                                </td>
+                                <td>
+                                    5,179,472
+                                </td>
+                                <td>&nbsp;
+                                    45.9
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr16" onclick='kCod="456";tr_clk(16, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    456: GOBIERNO REGIONAL DEL DEPARTAMENTO DE PASCO
+                                    
+                                </td>
+                                <td>
+                                    3,623,512
+                                </td>
+                                <td>
+                                    8,472,476
+                                </td>
+                                <td>
+                                    8,283,220
+                                </td>
+                                <td>
+                                    8,128,609
+                                </td>
+                                <td>
+                                    8,084,474
+                                </td>
+                                <td>
+                                    7,136,546
+                                </td>
+                                <td>
+                                    6,844,841
+                                </td>
+                                <td>&nbsp;
+                                    84.2
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr17" onclick='kCod="457";tr_clk(17, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    457: GOBIERNO REGIONAL DEL DEPARTAMENTO DE PIURA
+                                    
+                                </td>
+                                <td>
+                                    4,755,859
+                                </td>
+                                <td>
+                                    47,760,273
+                                </td>
+                                <td>
+                                    40,254,169
+                                </td>
+                                <td>
+                                    33,131,987
+                                </td>
+                                <td>
+                                    31,940,568
+                                </td>
+                                <td>
+                                    26,713,610
+                                </td>
+                                <td>
+                                    25,869,775
+                                </td>
+                                <td>&nbsp;
+                                    55.9
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr18" onclick='kCod="458";tr_clk(18, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    458: GOBIERNO REGIONAL DEL DEPARTAMENTO DE PUNO
+                                    
+                                </td>
+                                <td>
+                                    8,334,971
+                                </td>
+                                <td>
+                                    9,252,615
+                                </td>
+                                <td>
+                                    8,575,265
+                                </td>
+                                <td>
+                                    7,961,335
+                                </td>
+                                <td>
+                                    7,677,025
+                                </td>
+                                <td>
+                                    6,416,568
+                                </td>
+                                <td>
+                                    6,284,378
+                                </td>
+                                <td>&nbsp;
+                                    69.3
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr19" onclick='kCod="459";tr_clk(19, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    459: GOBIERNO REGIONAL DEL DEPARTAMENTO DE SAN MARTIN
+                                    
+                                </td>
+                                <td>
+                                    6,513,745
+                                </td>
+                                <td>
+                                    22,210,033
+                                </td>
+                                <td>
+                                    21,914,005
+                                </td>
+                                <td>
+                                    21,541,754
+                                </td>
+                                <td>
+                                    21,006,462
+                                </td>
+                                <td>
+                                    19,709,771
+                                </td>
+                                <td>
+                                    19,315,657
+                                </td>
+                                <td>&nbsp;
+                                    88.7
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr20" onclick='kCod="460";tr_clk(20, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    460: GOBIERNO REGIONAL DEL DEPARTAMENTO DE TACNA
+                                    
+                                </td>
+                                <td>
+                                    2,737,981
+                                </td>
+                                <td>
+                                    7,529,424
+                                </td>
+                                <td>
+                                    7,417,014
+                                </td>
+                                <td>
+                                    7,183,204
+                                </td>
+                                <td>
+                                    7,150,448
+                                </td>
+                                <td>
+                                    5,772,996
+                                </td>
+                                <td>
+                                    5,744,544
+                                </td>
+                                <td>&nbsp;
+                                    76.7
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr21" onclick='kCod="461";tr_clk(21, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    461: GOBIERNO REGIONAL DEL DEPARTAMENTO DE TUMBES
+                                    
+                                </td>
+                                <td>
+                                    2,776,011
+                                </td>
+                                <td>
+                                    72,894,369
+                                </td>
+                                <td>
+                                    66,299,885
+                                </td>
+                                <td>
+                                    53,723,865
+                                </td>
+                                <td>
+                                    53,699,039
+                                </td>
+                                <td>
+                                    51,737,895
+                                </td>
+                                <td>
+                                    51,682,355
+                                </td>
+                                <td>&nbsp;
+                                    71.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr22" onclick='kCod="462";tr_clk(22, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    462: GOBIERNO REGIONAL DEL DEPARTAMENTO DE UCAYALI
+                                    
+                                </td>
+                                <td>
+                                    5,101,054
+                                </td>
+                                <td>
+                                    5,230,583
+                                </td>
+                                <td>
+                                    4,966,176
+                                </td>
+                                <td>
+                                    4,189,047
+                                </td>
+                                <td>
+                                    4,167,203
+                                </td>
+                                <td>
+                                    4,005,202
+                                </td>
+                                <td>
+                                    3,951,686
+                                </td>
+                                <td>&nbsp;
+                                    76.6
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr23" onclick='kCod="463";tr_clk(23, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    463: GOBIERNO REGIONAL DEL DEPARTAMENTO DE LIMA
+                                    
+                                </td>
+                                <td>
+                                    7,407,804
+                                </td>
+                                <td>
+                                    10,164,318
+                                </td>
+                                <td>
+                                    8,612,731
+                                </td>
+                                <td>
+                                    8,575,685
+                                </td>
+                                <td>
+                                    8,279,743
+                                </td>
+                                <td>
+                                    7,505,924
+                                </td>
+                                <td>
+                                    7,414,752
+                                </td>
+                                <td>&nbsp;
+                                    73.8
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr24" onclick='kCod="464";tr_clk(24, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    464: GOBIERNO REGIONAL DE LA PROVINCIA CONSTITUCIONAL DEL CALLAO
+                                    
+                                </td>
+                                <td>
+                                    4,569,259
+                                </td>
+                                <td>
+                                    16,200,136
+                                </td>
+                                <td>
+                                    15,090,436
+                                </td>
+                                <td>
+                                    14,303,198
+                                </td>
+                                <td>
+                                    14,149,282
+                                </td>
+                                <td>
+                                    6,621,045
+                                </td>
+                                <td>
+                                    6,557,641
+                                </td>
+                                <td>&nbsp;
+                                    40.9
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr25" onclick='kCod="465";tr_clk(25, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    465: MUNICIPALIDAD METROPOLITANA DE LIMA
+                                    
+                                </td>
+                                <td>
+                                    10,411,171
+                                </td>
+                                <td>
+                                    10,465,287
+                                </td>
+                                <td>
+                                    10,142,351
+                                </td>
+                                <td>
+                                    9,790,465
+                                </td>
+                                <td>
+                                    9,753,840
+                                </td>
+                                <td>
+                                    9,252,492
+                                </td>
+                                <td>
+                                    9,229,625
+                                </td>
+                                <td>&nbsp;
+                                    88.4
+                                </td>
+                            </tr>
+                            
+                        
+                            </table>
+                        
+</body>
