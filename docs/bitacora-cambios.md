@@ -2,6 +2,18 @@
 
 Toda corrección, cambio de método o decisión editorial que afecte lo publicado, con fecha y qué cambió. Lo más reciente arriba.
 
+## 2026-12-09 · Actualización de los observatorios
+
+- **Museo de la planificación (PEDN al 2050 verificado):** el PEDN sigue vigente (DS 095-2022-PCM, actualizado por DS 103-2023-PCM). Se agrega a su historial la RPCD 076-2025/CEPLAN/PCD (27 ago 2025, modificó 154 fichas técnicas; copia en SITEAL-UNESCO, falta el enlace de gob.pe), además de la RPCD 046-2026 ya catalogada. En la PGG se registra la RPCD 081-2026/CEPLAN/PCD (lineamientos para vincular políticas y planes con la PGG; no cambia la PGG). El «relanzamiento» del PEDN anunciado por el CEPLAN en dic. 2025 no es una norma ni una versión nueva.
+- **El Niño · MEF:** cortes del 7 y 9 dic (descarga automática; la propuesta automática sigue fallando por el paso 6b). Avance 55,7 % al 9 dic (PIM S/ 5 146 M, devengado S/ 2 867 M). El PIM del nivel nacional bajó S/ 119 M entre el 7 y el 9 dic, todo en actividades de Defensa: **falta verificar qué norma lo explica**.
+- **El Niño · ENFEN:** sin comunicado nuevo; sigue el N.º 21 (30 nov). El próximo se espera el 14 dic.
+- **El Niño · SENAMHI:** 46 avisos de lluvia desde el 1 set (los del 4 y 7 dic, nivel rojo para costa norte y sierra) y 285 avisos de ríos. Se ubicaron 14 estaciones nuevas con el mapa de estaciones del SENAMHI y las capas de departamentos, provincias y cuencas de IDESEP.
+- **El Niño · Salud (CDC):** dengue y EDA a la SE 47 (corte 28 nov). Dengue: 136 679 casos acumulados en 2026 frente a 33 925 en 2025 a la misma semana; 194 defunciones. Las sumas semanales cuadran con la tabla oficial y la suma de departamentos con el total del país. Leptospirosis sin corte nuevo (sigue la SE 45).
+- **El Niño · INDECI:** 51 reportes nuevos (1 al 8 dic) quedaron listados en la rama `indeci-2026-12-09`. La automatización que archiva los PDF no terminó en 45 minutos (el portal responde rápido desde el Perú, no desde los servidores de GitHub) y se canceló; las cifras se copiarán a `emergencias.csv` cuando los PDF estén archivados.
+- **Salud:** el archivo abierto del SINADEF no cambió (mismo tamaño; el servidor lo fecha el 6 may 2024). RENIPRESS se mantiene con el corte del 16 nov.
+- **Incendios:** en pausa; no se actualiza.
+- Revisión: sin revisión de cuatro ojos (suspendida); preparado, revisado y unido por Claude. Pruebas: 64 pasan.
+
 ## 2026-12-01: El Niño, actualización y salud semana a semana (sin revisión de cuatro ojos)
 - **Presupuesto (MEF):** cortes del 30 nov y 1 dic. Al 1 dic, 53,3 % del PP 0068 (PIM S/ 5,209.9 M; devengado S/ 2,777.2 M). Nacional 45,1 %, municipal 56,9 %, regional 74,8 %. La Libertad sigue última (25,2 %); Arequipa pasa a penúltima porque su PIM subió de S/ 31,0 M a S/ 45,6 M.
 - **ENFEN N.º 21 (30 nov):** Niño Costero extraordinario hasta febrero, fuerte hasta mayo y presente hasta julio de 2027. Lluvias sobre lo normal hasta el verano, con posibles récords en la costa norte; Poechos podría descargar grandes volúmenes; más oleajes anómalos del norte. Se actualizan los pronósticos por región y se agregan cuatro regiones de la Amazonía centro y sur con caudales bajo lo normal. Próximo comunicado: 14 dic.
