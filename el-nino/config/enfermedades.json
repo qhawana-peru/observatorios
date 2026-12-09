@@ -1,6 +1,6 @@
 {
   "_ayuda": "Enfermedades sensibles al clima en el Observatorio El Niño (piloto). Cifras de las salas situacionales del CDC-MINSA: casos confirmados y probables (dengue y leptospirosis) y episodios (EDA). Las series semanales están en el-nino/datos/enfermedades_semanal.csv y las tablas por departamento en dengue_cdc.csv y leptospirosis_cdc.csv. Método y cómo actualizar: docs/el-nino-dengue.md.",
-  "consultado": "2026-12-01",
+  "consultado": "2026-12-09",
   "hitos": [
     {
       "se": 6,
@@ -28,36 +28,35 @@
     "nombre": "Dengue",
     "fuente": "CDC-MINSA, Sala situacional de enfermedades metaxénicas",
     "url": "https://app7.dge.gob.pe/maps2/shiny_metaxenicas_web/",
-    "se": 46,
-    "corte": "2026-11-21",
-    "actualizado_fuente": "2026-11-25",
+    "se": 47,
+    "corte": "2026-11-28",
     "unidad": "casos",
     "nacional": {
       "defunciones_hasta_se": {
         "2023": 435,
-        "2024": 254,
+        "2024": 255,
         "2025": 53,
-        "2026": 171
+        "2026": 194
       },
       "casos_en_la_se": {
-        "2021": 1120,
-        "2022": 1240,
-        "2023": 1530,
-        "2024": 969,
-        "2025": 300,
-        "2026": 10204
+        "2021": 1136,
+        "2022": 1202,
+        "2023": 1590,
+        "2024": 1133,
+        "2025": 336,
+        "2026": 9069
       },
       "defunciones_en_la_se": {
         "2023": 0,
         "2024": 1,
-        "2025": 1,
-        "2026": 23
+        "2025": 0,
+        "2026": 27
       },
       "incidencia_hasta_se": {
-        "2023": 735.1,
-        "2024": 777.95,
-        "2025": 98.76,
-        "2026": 363.15
+        "2023": 739.8,
+        "2024": 781.27,
+        "2025": 99.75,
+        "2026": 394.52
       }
     },
     "anios_comparacion": [
@@ -98,17 +97,17 @@
     "nombre": "Enfermedades diarreicas agudas (EDA)",
     "fuente": "CDC-MINSA, Sala situacional de EDA",
     "url": "https://app7.dge.gob.pe/maps2/shiny_eda_web/",
-    "se": 46,
-    "corte": "2026-11-21",
+    "se": 47,
+    "corte": "2026-11-28",
     "unidad": "episodios",
     "nacional": {
       "defunciones_hasta_se": {
-        "2025": 36,
+        "2025": 37,
         "2026": 28
       },
       "hospitalizaciones_hasta_se": {
-        "2025": 11260,
-        "2026": 12337
+        "2025": 11533,
+        "2026": 12633
       }
     },
     "anios_comparacion": [

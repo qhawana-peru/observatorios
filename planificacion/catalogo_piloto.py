@@ -75,7 +75,7 @@ INDICADORES = [
 # Hilos. Cada fila: hilo, serie, etiqueta, plan_id, tipo (meta | medido | meta-otra), ámbito, población, criterio, puntos, fuente, url, nota
 HILO = [
     ("anemia", "pedn", "PEDN al 2050", "pedn", "meta", "Perú", "6 a 35 meses", "Fijada antes del cambio de criterio de 2024", "2021=38.8;2026=30;2030=22;2040=21;2050=20",
-     "PEDN al 2050, indicadores (CEPLAN), AE 1.2.3", PEDN_IND, "Copia del documento oficial; falta enlazar la de CEPLAN. La RPCD 046-2026/CEPLAN/PCD modificó 26 fichas: por verificar si esta fue una."),
+     "PEDN al 2050, indicadores (CEPLAN), AE 1.2.3", PEDN_IND, "Copia del documento oficial; falta enlazar la de CEPLAN. Las RPCD 076-2025 (154 fichas) y 046-2026 (26 fichas) del CEPLAN modificaron fichas: por verificar si esta fue una."),
     ("anemia", "pndis", "Política de Desarrollo e Inclusión Social", "pn-40", "meta", "Perú", "6 a 35 meses", "Fijada antes del cambio de criterio de 2024", "2021=38.8;2024=36.8;2030=32.3",
      "Reporte de cumplimiento 2024 de la PNDIS (MIDIS), indicador IOP.01.02", PNDIS_REP, "Valor 2024 reportado: 43,7 %."),
     ("anemia", "pmanemia", "Plan Multisectorial contra la Anemia 2024-2030", "", "meta", "Perú", "menores de 36 meses", "", "2030=37.2",

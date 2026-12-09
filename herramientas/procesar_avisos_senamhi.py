@@ -32,7 +32,15 @@ EST = {"BORJA": ("LORETO", "DATEM DEL MARAÑON", "Intercuenca 49877"), "BELLAVIS
        "MASHCÓN": ("CAJAMARCA", "CAJAMARCA", "Cuenca Crisnejas"), "PAUCARTAMBO": ("CUSCO", "PAUCARTAMBO", "Cuenca Urubamba"),
        "PTE. CHILETE": ("CAJAMARCA", "CONTUMAZA", "Cuenca Jequetepeque"), "PUCHACA": ("LAMBAYEQUE", "FERREÑAFE", "Cuenca Motupe"),
        "RIO TULUMAYO": ("JUNIN", "CHANCHAMAYO", "Cuenca Perené"), "SALITRAL": ("PIURA", "MORROPON", "Cuenca Piura"),
-       "SHANAO": ("SAN MARTIN", "LAMAS", "Cuenca Mayo")}
+       "SHANAO": ("SAN MARTIN", "LAMAS", "Cuenca Mayo"),
+       # Agregadas el 9 dic 2026 (mapa de estaciones del SENAMHI + departamentos, provincias y cuencas en IDESEP):
+       "HUAYABAMBA": ("SAN MARTIN", "MARISCAL CACERES", "Cuenca Huayabamba"), "PICOTA": ("SAN MARTIN", "PICOTA", "Intercuenca Medio Huallaga"),
+       "PTE. BELLA": ("HUANUCO", "LEONCIO PRADO", "Intercuenca Alto Huallaga"), "PUENTE CHIRANI": ("JUNIN", "CHANCHAMAYO", "Cuenca Perené"),
+       "PUENTE CRISNEJAS": ("CAJAMARCA", "SAN MARCOS", "Cuenca Crisnejas"), "PUENTE PALMIRA": ("LA LIBERTAD", "GRAN CHIMU", "Cuenca Chicama"),
+       "PUENTE TOCACHE": ("SAN MARTIN", "TOCACHE", "Intercuenca Alto Huallaga"), "PUERTO INCA": ("HUANUCO", "PUERTO INCA", "Cuenca Pachitea"),
+       "SALINAR": ("LA LIBERTAD", "ASCOPE", "Cuenca Chicama"), "SAN ALEJANDRO": ("UCAYALI", "PADRE ABAD", "Cuenca Aguaytía"),
+       "SAN PEDRO": ("PIURA", "MORROPON", "Cuenca Piura"), "TAMBOGRANDE": ("PIURA", "PIURA", "Cuenca Piura"),
+       "TINGO MARÍA": ("HUANUCO", "LEONCIO PRADO", "Intercuenca Alto Huallaga"), "YÓNAN GORE": ("CAJAMARCA", "CONTUMAZA", "Cuenca Jequetepeque")}
 # Sin ubicar a propósito: LAGARTO IRD y YURIMAGUAS DHN no figuran en el mapa de estaciones del SENAMHI (son de otras redes).
 
 
