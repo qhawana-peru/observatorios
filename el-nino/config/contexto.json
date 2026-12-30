@@ -1,21 +1,21 @@
 {
   "_fuentes": {
-    "pronostico": "Comunicado Oficial ENFEN N° 21-2026 (30 nov 2026)",
+    "pronostico": "Comunicado Oficial ENFEN N° 22-2026 (14 dic 2026)",
     "plan": "El Peruano, 27 jun 2026: el Ejecutivo informa los gobiernos regionales con plan de gestión del riesgo aprobado"
   },
   "pronostico": {
-    "Tumbes": "Lluvias sobre lo normal hasta el verano de 2027, con más episodios moderados a fuertes que podrían marcar récords; caudal del río Tumbes muy superior a lo normal. Más oleajes anómalos del norte en el verano.",
-    "Piura": "Lluvias sobre lo normal hasta el verano de 2027, con más episodios moderados a fuertes que podrían marcar récords; Chira sobre lo normal y Piura muy superior. Poechos podría descargar grandes volúmenes si sube el Chira.",
-    "Lambayeque": "Lluvias sobre lo normal hasta el verano de 2027; río La Leche sobre lo normal. El embalse Tinajones seguirá subiendo.",
-    "La Libertad": "Lluvias sobre lo normal hasta el verano de 2027; río Jequetepeque sobre lo normal. El embalse Gallito Ciego seguirá subiendo.",
+    "Tumbes": "Lluvias muy superiores a lo normal hasta el verano de 2027, con episodios fuertes y nuevos récords; río Tumbes muy sobre lo normal hasta marzo. Oleajes fuertes del norte en enero.",
+    "Piura": "Lluvias muy superiores a lo normal hasta el verano de 2027, con nuevos récords; ríos muy sobre lo normal hasta marzo. Poechos sigue descargando hacia el río Chira.",
+    "Lambayeque": "Lluvias muy superiores a lo normal hasta el verano de 2027; ríos muy sobre lo normal hasta marzo. Tinajones podría llegar cerca de su capacidad máxima a fin de año.",
+    "La Libertad": "Lluvias muy superiores a lo normal en la costa y la vertiente occidental hasta el verano de 2027. Gallito Ciego podría llegar cerca de su capacidad máxima a fin de año.",
     "Cajamarca": "Sierra norte occidental con lluvias sobre lo normal hasta el verano de 2027 (cuencas del Jequetepeque y de San Lorenzo).",
     "Áncash": "Costa y sierra central occidental con lluvias sobre lo normal hasta el verano de 2027.",
-    "Lima": "Costa central y sierra central occidental con lluvias sobre lo normal; ríos Chillón, Rímac y Lurín con caudales superiores desde enero de 2027.",
-    "Lima Metropolitana": "Lluvias sobre lo normal; ríos Chillón, Rímac y Lurín con caudales superiores desde enero de 2027.",
+    "Lima": "Lluvias muy superiores a lo normal en la costa y la vertiente occidental hasta el verano de 2027; ríos sobre lo normal desde enero de 2027.",
+    "Lima Metropolitana": "Lluvias muy superiores a lo normal en la costa hasta el verano de 2027; ríos Chillón, Rímac y Lurín sobre lo normal desde enero de 2027. Mar más alto y oleajes fuertes del norte en enero.",
     "Callao": "Lluvias sobre lo normal; ríos Chillón y Rímac con caudales superiores desde enero de 2027. Nivel del mar muy superior al normal y más oleajes anómalos del norte en el verano.",
-    "Puno": "Lluvias de normales a bajo lo normal en la región del Titicaca; ríos del Titicaca bajo lo normal, lo que afecta la recuperación del nivel del lago.",
-    "Ica": "Lluvias sobre lo normal en el verano de 2027; ríos Pisco e Ica con caudales superiores desde enero de 2027.",
-    "Ucayali": "Caudales bajo sus promedios históricos (río Ucayali).",
+    "Puno": "Lluvias de normales a inferiores en la sierra sur y el Titicaca; caudales muy por debajo de lo normal en la vertiente del Titicaca.",
+    "Ica": "Lluvias muy superiores a lo normal en la costa hasta el verano de 2027; ríos sobre lo normal desde enero de 2027.",
+    "Ucayali": "Sin mención específica en el N.º 22 (el N.º 21 preveía caudales bajo sus promedios en el río Ucayali).",
     "Huánuco": "Caudales bajo sus promedios históricos (río Huallaga).",
     "Apurímac": "Caudales bajo sus promedios históricos (río Apurímac).",
     "Cusco": "Caudales bajo sus promedios históricos (ríos Vilcanota y Apurímac)."
